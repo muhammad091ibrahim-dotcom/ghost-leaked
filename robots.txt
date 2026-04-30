@@ -1,0 +1,4 @@
+User-agent: LightspeedSystemsCrawler
+Disallow: /
+
+#deny lightspeed: too many requests
